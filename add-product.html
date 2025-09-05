@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EcomPanel - Add Product</title>
+    <!-- Stylesheets -->
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon">
+    <link href="./assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./assets/icons/fontawesome/css/fontawesome.min.css" rel="stylesheet">
+    <link href="./assets/icons/fontawesome/css/brands.min.css" rel="stylesheet">
+    <link href="./assets/icons/fontawesome/css/solid.min.css" rel="stylesheet">
+    <link href="./assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+    <!-- Main Wrapper -->
+    <div id="main-wrapper" class="d-flex">
+        <div class="sidebar">
+                <!-- Sidebar -->
+               <div class="sidebar-header">
+                   <div class="lg-logo"><a href="index.html"><img src="./assets/images/logo.png" class="large-logo-img" alt="logo large"></a></div>
+                   <div class="sm-logo"><a href="index.html"><img src="./assets/images/small-logo.png" class="small-logo-img" alt="logo small"></a></div>
+               </div>
+               <div class="sidebar-body  custom-scrollbar">
+                    <ul class="sidebar-menu">
+                        <li class="sidebar-label">Main</li>
+                        <li><a href="index.html" class="sidebar-link"><i class="fa-solid fa-house"></i><p>Dashboard</p></a></li>
+                        <li><a href="product.html" class="sidebar-link"><i class="fa-solid fa-box"></i><p>Product</p></a></li>
+                        <li><a href="add-product.html" class="sidebar-link active"><i class="fa-solid fa-plus"></i><p>Add Product</p></a></li>
+                        <li><a href="details-product.html" class="sidebar-link"><i class="fa-solid fa-eye"></i><p>Show Product</p></a></li>
+                        <li><a href="order.html" class="sidebar-link"><i class="fa-solid fa-cart-shopping"></i><p>Order</p></a></li>
+                        <li><a href="customer.html" class="sidebar-link"><i class="fa-solid fa-users"></i><p>Customer</p></a></li>
+                        <li><a href="analytics.html" class="sidebar-link"><i class="fa-regular fa-chart-bar"></i><p>Analytics</p></a></li>
+                        <li><a href="setting.html" class="sidebar-link"><i class="fa-regular fa-gear"></i><p>Setting</p></a></li>
+                        <li><a href="profile.html" class="sidebar-link"><i class="fa-regular fa-user"></i><p>Profile</p></a></li>
+                        <li><a href="#" class="sidebar-link submenu-parent"><i class="fa-solid fa-list"></i><p>Pages <i class="fa-solid fa-chevron-right right-icon"></i></p></a>
+                            <ul class="sidebar-submenu">
+                                <li><a href="login.html" class="submenu-link"><i class="fa-solid fa-fingerprint"></i><p>Login</p></a></li>
+                                <li><a href="signup.html" class="submenu-link"><i class="fa-solid fa-user-plus"></i><p>Register</p></a></li>
+                                <li><a href="forgot-password.html" class="submenu-link"><i class="fa-solid fa-recycle"></i><p>Forgot password</p></a></li>
+                                <li><a href="404.html" class="submenu-link"><i class="fa-solid fa-ban"></i><p>404 page</p></a></li>
+                                <li><a href="500.html" class="submenu-link"><i class="fa-brands fa-500px"></i><p>500 page</p></a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#" class="sidebar-link"><i class="fa-solid fa-arrow-right-from-bracket"></i><p>Logout</p></a></li>
+                    
+                    </ul>
+               </div>
+        </div>
+
+
+         <!-- Header -->
+           <div class="header-overlay"></div>
+        <div class="header d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center">
+            <div class="menu-toggle me-3 d-block d-lg-none text-color-1"><span><i class="fa-solid fa-bars font-size-24"></i></span></div>
+            <div class="collapse-sidebar me-3 d-none d-lg-block text-color-1"><span><i class="fa-solid font-size-24 fa-bars"></i></span></div>
+            <div><h1 class="page-title">Add Product</h1></div>
+        </div>
+        <div class="d-flex align-items-center">
+            <div class="d-none d-md-block d-lg-block me-4">
+                    <div class="search-container">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" class="search-input" placeholder="Search anything..." >
+                    </div>
+            </div>
+            <ul class="nav d-flex align-items-center">
+                <!-- Messages Dropdown -->
+                <li class="nav-item me-2">
+                    <a href="#" class="text-color-1 position-relative header-nav-item"  role="button" 
+                        data-bs-toggle="dropdown" 
+                        data-bs-offset="0,0" 
+                        aria-expanded="false">
+                        <i class="fa-solid fa-envelope fa-lg"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end mt-3">
+                        <div id="chatmessage" class="h-380 scroll-y p-3 custom-scrollbar">
+                            <!-- Chat Timeline -->
+                            <ul class="timeline">
+                                <!-- Item 1 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-1.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">We talked about a project...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 30 min ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 2 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-2.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">You sent an email to the client...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 1 hour ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 3 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-3.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Meeting with the design team...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 2 hours ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 4 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-4.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Reviewed the project documents...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> Yesterday</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 5 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-5.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Finalized the project timeline...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 2 days ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <a class="all-notification" href="#">See all message <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </li>
+                <!-- Notifications Dropdown -->
+                <li class="nav-item me-2">
+                    <a href="#" class="text-color-1 notification header-nav-item" 
+                        role="button" 
+                        data-bs-toggle="dropdown" 
+                        data-bs-offset="0,0" 
+                        aria-expanded="false">
+                        <i class="fa-regular fa-bell fa-lg"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end mt-3">
+                        <div id="Notification" class="h-380 scroll-y p-3 custom-scrollbar">
+                            <!-- Notifications Timeline -->
+                            <ul class="timeline">
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/profile.png">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Dr Smith uploaded a new report</h6>
+                                            <small class="d-block">10 December 2023 - 08:15 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-info">
+                                            AP
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">New Appointment Scheduled</h6>
+                                            <small class="d-block">10 December 2023 - 09:45 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-success">
+                                            <i class="fa fa-check-circle"></i>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Patient checked in at reception</h6>
+                                            <small class="d-block">10 December 2023 - 10:20 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/profile.png">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Dr Alice shared a prescription</h6>
+                                            <small class="d-block">10 December 2023 - 11:00 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-danger">
+                                            EM
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Emergency Alert: Critical Patient</h6>
+                                            <small class="d-block">10 December 2023 - 11:30 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-primary">
+                                            <i class="fa fa-calendar-alt"></i>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Next Appointment Reminder</h6>
+                                            <small class="d-block">10 December 2023 - 12:00 PM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                            
+                        </div>
+                        <a class="all-notification" href="#">See all notifications <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </li>
+                <li class="nav-item me-2" id="themeToggle">
+                    <span class="header-nav-item sun-icon">
+                        <svg fill="currentColor" width="20px" height="20px" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"  d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path>
+                        </svg>
+                    </span>
+                    <span class="moon-icon header-nav-item d-none">
+                        <svg fill="currentColor" width="20px" height="20px"  viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                    </span>
+                </li>
+                <!-- User Profile -->
+                <li class="nav-item dropdown user-profile">
+                    <div class="d-flex align-items-center dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img src="./assets/images/avatar-2.jpg" class="user-avatar" alt="">
+                        <div>
+                            <ul class="dropdown-menu mt-3">
+                                <li><h6 class="dropdown-header">Settings</h6></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-regular fa-user"></i> Profile Settings</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-regular fa-bell"></i> Notifications</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-solid fa-shield-halved"></i> Privacy &amp; Security</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-regular fa-credit-card"></i> Billing</a></li>
+                                <li>
+                                    <div class="sign-out">
+                                    <a class="dropdown-item text-danger" href="#"><i class="fa-solid fa-right-from-bracket"></i> Sign out</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        </div>
+       <!-- Content Wrapper -->
+        <div class="content-wrapper">
+            <!-- Main Content -->
+            <div class="main-content">
+                <div class="card mt-4">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h5 class="card-title">Add New Product</h5>
+                        <a href="product.html" class="btn btn-outline-secondary" data-page="products">
+                            <i class="fa fa-arrow-left me-1"></i> Back to Products
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <form id="productForm">
+                            <div class="row">
+                                <div class="col-md-8">
+                                    <div class="card mb-4">
+                                        <div class="card-header">
+                                            <h6 class="card-title mb-0">Basic Information</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <div class="mb-3">
+                                                <label for="productName" class="form-label">Product Name</label>
+                                                <input type="text" class="form-control" id="productName" required>
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="productDescription" class="form-label">Description</label>
+                                                <textarea class="form-control" id="productDescription" rows="4"></textarea>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-md-6">
+                                                    <div class="mb-3">
+                                                        <label for="productPrice" class="form-label">Price ($)</label>
+                                                        <input type="number" class="form-control" id="productPrice" step="0.01" min="0" required>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <div class="mb-3">
+                                                        <label for="productComparePrice" class="form-label">Compare at Price ($)</label>
+                                                        <input type="number" class="form-control" id="productComparePrice" step="0.01" min="0">
+                                                        <div class="form-text">Show a discounted price by adding the original price.</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-md-6">
+                                                    <div class="mb-3">
+                                                        <label for="productCost" class="form-label">Cost per item ($)</label>
+                                                        <input type="number" class="form-control" id="productCost" step="0.01" min="0">
+                                                        <div class="form-text">Customers won't see this.</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <div class="mb-3">
+                                                        <label for="productSKU" class="form-label">SKU (Stock Keeping Unit)</label>
+                                                        <input type="text" class="form-control" id="productSKU">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="productBarcode" class="form-label">Barcode (ISBN, UPC, GTIN, etc.)</label>
+                                                <input type="text" class="form-control" id="productBarcode">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="card mb-4">
+                                        <div class="card-header">
+                                            <h6 class="card-title mb-0">Inventory</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <div class="mb-3">
+                                                <label for="productQuantity" class="form-label">Quantity</label>
+                                                <input type="number" class="form-control" id="productQuantity" min="0" required>
+                                            </div>
+                                            <div class="form-check form-switch mb-3">
+                                                <input class="form-check-input" type="checkbox" id="productTrackQuantity" checked>
+                                                <label class="form-check-label" for="productTrackQuantity">Track quantity</label>
+                                            </div>
+                                            <div class="form-check form-switch mb-3">
+                                                <input class="form-check-input" type="checkbox" id="productContinueSelling">
+                                                <label class="form-check-label" for="productContinueSelling">Continue selling when out of stock</label>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="card mb-4">
+                                        <div class="card-header d-flex justify-content-between align-items-center">
+                                            <h6 class="card-title mb-0">Product Attributes</h6>
+                                            <button type="button" class="btn btn-sm btn-outline-primary" id="addAttribute">
+                                                <i class="fa fa-plus-circle me-1"></i> Add Attribute
+                                            </button>
+                                        </div>
+                                        <div class="card-body" id="attributesContainer">
+                                            <div class="attribute-row">
+                                                <div class="row">
+                                                    <div class="col-md-5">
+                                                        <div class="mb-3">
+                                                            <label class="form-label">Attribute Name</label>
+                                                            <input type="text" class="form-control" placeholder="e.g., Size, Color, Material">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="mb-3">
+                                                            <label class="form-label">Values</label>
+                                                            <input type="text" class="form-control" placeholder="Separate options with commas">
+                                                            <div class="form-text">Separate options with commas (e.g., Small, Medium, Large)</div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-1 d-flex align-items-end">
+                                                        <div class="remove-attribute">
+                                                            <i class="fa-solid fa-circle-xmark"></i>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="card mb-4">
+                                        <div class="card-header">
+                                            <h6 class="card-title mb-0">Shipping</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <div class="form-check form-switch mb-3">
+                                                <input class="form-check-input" type="checkbox" id="productPhysical" checked>
+                                                <label class="form-check-label" for="productPhysical">This is a physical product</label>
+                                            </div>
+                                            <div id="shippingFields">
+                                                <div class="row">
+                                                    <div class="col-md-6">
+                                                        <div class="mb-3">
+                                                            <label for="productWeight" class="form-label">Weight</label>
+                                                            <div class="input-group">
+                                                                <input type="number" class="form-control" id="productWeight" step="0.01" min="0">
+                                                                <span class="input-group-text">kg</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="mb-3">
+                                                            <label class="form-label">Customs Information</label>
+                                                            <select class="form-select" id="productHarmonizedCode">
+                                                                <option value="">Select HS code</option>
+                                                                <option value="611030">611030 - Cotton sweaters</option>
+                                                                <option value="640319">640319 - Footwear</option>
+                                                                <option value="851712">851712 - Mobile phones</option>
+                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="mb-3">
+                                                    <label for="productCountry" class="form-label">Country of origin</label>
+                                                    <select class="form-select" id="productCountry">
+                                                        <option value="">Select country</option>
+                                                        <option value="US">United States</option>
+                                                        <option value="CN">China</option>
+                                                        <option value="IN">India</option>
+                                                        <option value="DE">Germany</option>
+                                                        <option value="JP">Japan</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="card mb-4">
+                                        <div class="card-header">
+                                            <h6 class="card-title mb-0">Status</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <div class="mb-3">
+                                                <label class="form-label">Product status</label>
+                                                <select class="form-select" id="productStatus">
+                                                    <option value="active">Active</option>
+                                                    <option value="draft">Draft</option>
+                                                    <option value="archived">Archived</option>
+                                                </select>
+                                            </div>
+                                            <div class="mb-3">
+                                                <label class="form-label">Product visibility</label>
+                                                <select class="form-select" id="productVisibility">
+                                                    <option value="visible">Visible</option>
+                                                    <option value="hidden">Hidden</option>
+                                                    <option value="search">Searchable but hidden</option>
+                                                </select>
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="productDate" class="form-label">Publish date</label>
+                                                <input type="datetime-local" class="form-control" id="productDate">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="card mb-4">
+                                        <div class="card-header">
+                                            <h6 class="card-title mb-0">Organization</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <div class="mb-3">
+                                                <label for="productCategory" class="form-label">Category</label>
+                                                <select class="form-select" id="productCategory">
+                                                    <option value="">Select category</option>
+                                                    <option value="electronics">Electronics</option>
+                                                    <option value="fashion">Fashion</option>
+                                                    <option value="home">Home & Kitchen</option>
+                                                    <option value="books">Books</option>
+                                                    <option value="sports">Sports & Outdoors</option>
+                                                </select>
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="productTags" class="form-label">Tags</label>
+                                                <input type="text" class="form-control" id="productTags" placeholder="Separate tags with commas">
+                                                <div class="form-text">Separate tags with commas (e.g., summer, new, trending)</div>
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="productVendor" class="form-label">Vendor</label>
+                                                <input type="text" class="form-control" id="productVendor">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="card mb-4">
+                                        <div class="card-header">
+                                            <h6 class="card-title mb-0">Media</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <div class="mb-3">
+                                                <label for="productImages" class="form-label">Product Images</label>
+                                                <input class="form-control" type="file" id="productImages" multiple accept="image/*">
+                                                <div class="form-text">Upload product images. The first image will be the main image.</div>
+                                            </div>
+                                            <div class="image-preview-container" id="imagePreviewContainer">
+                                                <!-- Image previews will be added here -->
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="card">
+                                        <div class="card-header">
+                                            <h6 class="card-title mb-0">Search Engine Listing</h6>
+                                        </div>
+                                        <div class="card-body">
+                                            <div class="mb-3">
+                                                <label for="productPageTitle" class="form-label">Page title</label>
+                                                <input type="text" class="form-control" id="productPageTitle">
+                                                <div class="form-text">~60 characters recommended</div>
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="productMetaDescription" class="form-label">Meta description</label>
+                                                <textarea class="form-control" id="productMetaDescription" rows="2"></textarea>
+                                                <div class="form-text">~160 characters recommended</div>
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="productURL" class="form-label">URL handle</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-text">example.com/products/</span>
+                                                    <input type="text" class="form-control" id="productURL">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-end mt-4">
+                                <button type="button" class="btn btn-outline-secondary me-2">Save as draft</button>
+                                <button type="submit" class="btn btn-primary">Add Product</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer -->
+            <div class="footer text-center shadow-sm py-3 mt-5">
+                <p class="m-0">Copyright © 2025. All Rights Reserved. <a href="https://www.templaterise.com/" class="text-primary" target="_blank" >Themes By TemplateRise</a></p>
+            </div>
+        </div>
+    </div>
+     <!-- Scripts -->
+    <script  src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script  src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script  src="./assets/plugin/chart/chart.js"></script>
+    <script  src="./assets/js/chart.js"></script>
+    <script  src="./assets/js/main.js"></script>
+</body>
+</html>

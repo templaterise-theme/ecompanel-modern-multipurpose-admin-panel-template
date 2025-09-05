@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EcomPanel Setting</title>
+    <!-- Stylesheets -->
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon">
+    <link href="./assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./assets/icons/fontawesome/css/fontawesome.min.css" rel="stylesheet">
+    <link href="./assets/icons/fontawesome/css/brands.min.css" rel="stylesheet">
+    <link href="./assets/icons/fontawesome/css/solid.min.css" rel="stylesheet">
+    <link href="./assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+    <!-- Main Wrapper -->
+    <div id="main-wrapper" class="d-flex">
+        <div class="sidebar">
+                <!-- Sidebar -->
+               <div class="sidebar-header">
+                   <div class="lg-logo"><a href="index.html"><img src="./assets/images/logo.png" class="large-logo-img" alt="logo large"></a></div>
+                   <div class="sm-logo"><a href="index.html"><img src="./assets/images/small-logo.png" class="small-logo-img" alt="logo small"></a></div>
+               </div>
+               <div class="sidebar-body  custom-scrollbar">
+                    <ul class="sidebar-menu">
+                        <li class="sidebar-label">Main</li>
+                        <li><a href="index.html" class="sidebar-link"><i class="fa-solid fa-house"></i><p>Dashboard</p></a></li>
+                        <li><a href="product.html" class="sidebar-link"><i class="fa-solid fa-box"></i><p>Product</p></a></li>
+                        <li><a href="add-product.html" class="sidebar-link"><i class="fa-solid fa-plus"></i><p>Add Product</p></a></li>
+                        <li><a href="details-product.html" class="sidebar-link"><i class="fa-solid fa-eye"></i><p>Show Product</p></a></li>
+                        <li><a href="order.html" class="sidebar-link"><i class="fa-solid fa-cart-shopping"></i><p>Order</p></a></li>
+                        <li><a href="customer.html" class="sidebar-link"><i class="fa-solid fa-users"></i><p>Customer</p></a></li>
+                        <li><a href="analytics.html" class="sidebar-link"><i class="fa-regular fa-chart-bar"></i><p>Analytics</p></a></li>
+                        <li><a href="setting.html" class="sidebar-link active"><i class="fa-regular fa-gear"></i><p>Setting</p></a></li>
+                        <li><a href="profile.html" class="sidebar-link"><i class="fa-regular fa-user"></i><p>Profile</p></a></li>
+                        <li><a href="#" class="sidebar-link submenu-parent"><i class="fa-solid fa-list"></i><p>Pages <i class="fa-solid fa-chevron-right right-icon"></i></p></a>
+                            <ul class="sidebar-submenu">
+                                <li><a href="login.html" class="submenu-link"><i class="fa-solid fa-fingerprint"></i><p>Login</p></a></li>
+                                <li><a href="signup.html" class="submenu-link"><i class="fa-solid fa-user-plus"></i><p>Register</p></a></li>
+                                <li><a href="forgot-password.html" class="submenu-link"><i class="fa-solid fa-recycle"></i><p>Forgot password</p></a></li>
+                                <li><a href="404.html" class="submenu-link"><i class="fa-solid fa-ban"></i><p>404 page</p></a></li>
+                                <li><a href="500.html" class="submenu-link"><i class="fa-brands fa-500px"></i><p>500 page</p></a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#" class="sidebar-link"><i class="fa-solid fa-arrow-right-from-bracket"></i><p>Logout</p></a></li>
+                    
+                    </ul>
+               </div>
+        </div>
+
+
+         <!-- Header -->
+        <div class="header-overlay"></div>
+        <div class="header d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center">
+            <div class="menu-toggle me-3 d-block d-lg-none text-color-1"><span><i class="fa-solid fa-bars font-size-24"></i></span></div>
+            <div class="collapse-sidebar me-3 d-none d-lg-block text-color-1"><span><i class="fa-solid font-size-24 fa-bars"></i></span></div>
+            <div><h1 class="page-title">Setting</h1></div>
+        </div>
+        <div class="d-flex align-items-center">
+            <div class="d-none d-md-block d-lg-block me-4">
+                    <div class="search-container">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" class="search-input" placeholder="Search anything..." >
+                    </div>
+            </div>
+            <ul class="nav d-flex align-items-center">
+                <!-- Messages Dropdown -->
+                <li class="nav-item me-2">
+                    <a href="#" class="text-color-1 position-relative header-nav-item"  role="button" 
+                        data-bs-toggle="dropdown" 
+                        data-bs-offset="0,0" 
+                        aria-expanded="false">
+                        <i class="fa-solid fa-envelope fa-lg"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end mt-3">
+                        <div id="chatmessage" class="h-380 scroll-y p-3 custom-scrollbar">
+                            <!-- Chat Timeline -->
+                            <ul class="timeline">
+                                <!-- Item 1 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-1.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">We talked about a project...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 30 min ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 2 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-2.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">You sent an email to the client...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 1 hour ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 3 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-3.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Meeting with the design team...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 2 hours ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 4 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-4.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Reviewed the project documents...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> Yesterday</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 5 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-5.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Finalized the project timeline...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 2 days ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <a class="all-notification" href="#">See all message <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </li>
+                <!-- Notifications Dropdown -->
+                <li class="nav-item me-2">
+                    <a href="#" class="text-color-1 notification header-nav-item" 
+                        role="button" 
+                        data-bs-toggle="dropdown" 
+                        data-bs-offset="0,0" 
+                        aria-expanded="false">
+                        <i class="fa-regular fa-bell fa-lg"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end mt-3">
+                        <div id="Notification" class="h-380 scroll-y p-3 custom-scrollbar">
+                            <!-- Notifications Timeline -->
+                            <ul class="timeline">
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/profile.png">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Dr Smith uploaded a new report</h6>
+                                            <small class="d-block">10 December 2023 - 08:15 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-info">
+                                            AP
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">New Appointment Scheduled</h6>
+                                            <small class="d-block">10 December 2023 - 09:45 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-success">
+                                            <i class="fa fa-check-circle"></i>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Patient checked in at reception</h6>
+                                            <small class="d-block">10 December 2023 - 10:20 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/profile.png">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Dr Alice shared a prescription</h6>
+                                            <small class="d-block">10 December 2023 - 11:00 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-danger">
+                                            EM
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Emergency Alert: Critical Patient</h6>
+                                            <small class="d-block">10 December 2023 - 11:30 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-primary">
+                                            <i class="fa fa-calendar-alt"></i>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Next Appointment Reminder</h6>
+                                            <small class="d-block">10 December 2023 - 12:00 PM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                            
+                        </div>
+                        <a class="all-notification" href="#">See all notifications <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </li>
+                <li class="nav-item me-2" id="themeToggle">
+                    <span class="header-nav-item sun-icon">
+                        <svg fill="currentColor" width="20px" height="20px" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"  d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path>
+                        </svg>
+                    </span>
+                    <span class="moon-icon header-nav-item d-none">
+                        <svg fill="currentColor" width="20px" height="20px"  viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                    </span>
+                </li>
+                <!-- User Profile -->
+                <li class="nav-item dropdown user-profile">
+                    <div class="d-flex align-items-center dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img src="./assets/images/avatar-2.jpg" class="user-avatar" alt="">
+                        <div>
+                            <ul class="dropdown-menu mt-3">
+                                <li><h6 class="dropdown-header">Settings</h6></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-regular fa-user"></i> Profile Settings</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-regular fa-bell"></i> Notifications</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-solid fa-shield-halved"></i> Privacy &amp; Security</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-regular fa-credit-card"></i> Billing</a></li>
+                                <li>
+                                    <div class="sign-out">
+                                    <a class="dropdown-item text-danger" href="#"><i class="fa-solid fa-right-from-bracket"></i> Sign out</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        </div>
+       <!-- Content Wrapper -->
+        <div class="content-wrapper">
+            <!-- Main Content -->
+            <div class="main-content">
+             <div class="row mt-4">
+                <div class="col-md-3">
+                    <div class="card">
+                        <div class="card-body p-0">
+                            <div class="list-group list-group-flush settings-nav">
+                                <a href="#" class="list-group-item list-group-item-action active" data-settings="store">Store Settings</a>
+                                <a href="#" class="list-group-item list-group-item-action" data-settings="payment">Payment Methods</a>
+                                <a href="#" class="list-group-item list-group-item-action" data-settings="shipping">Shipping Options</a>
+                                <a href="#" class="list-group-item list-group-item-action" data-settings="tax">Tax Settings</a>
+                                <a href="#" class="list-group-item list-group-item-action" data-settings="notifications">Notifications</a>
+                                <a href="#" class="list-group-item list-group-item-action" data-settings="security">Security</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <!-- Store Settings -->
+                    <div class="settings-content active" id="store-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="card-title">Store Settings</h5>
+                            </div>
+                            <div class="card-body">
+                                <form>
+                                    <div class="row mb-3">
+                                        <div class="col-md-6">
+                                            <label for="storeName" class="form-label">Store Name</label>
+                                            <input type="text" class="form-control" id="storeName" value="ShopDash Store">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="storeEmail" class="form-label">Store Email</label>
+                                            <input type="email" class="form-control" id="storeEmail" value="contact@shopdash.com">
+                                        </div>
+                                    </div>
+                                    <div class="row mb-3">
+                                        <div class="col-md-6">
+                                            <label for="storePhone" class="form-label">Store Phone</label>
+                                            <input type="text" class="form-control" id="storePhone" value="+1 (234) 567-8900">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="storeCurrency" class="form-label">Currency</label>
+                                            <select class="form-select" id="storeCurrency">
+                                                <option selected>US Dollar (USD)</option>
+                                                <option>Euro (EUR)</option>
+                                                <option>British Pound (GBP)</option>
+                                                <option>Japanese Yen (JPY)</option>
+                                                <option>Canadian Dollar (CAD)</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="storeAddress" class="form-label">Store Address</label>
+                                        <textarea class="form-control" id="storeAddress" rows="2">123 Commerce St, New York, NY 10001, USA</textarea>
+                                    </div>
+                                    <div class="row mb-3">
+                                        <div class="col-md-4">
+                                            <label for="timezone" class="form-label">Timezone</label>
+                                            <select class="form-select" id="timezone">
+                                                <option selected>(UTC-05:00) Eastern Time</option>
+                                                <option>(UTC-06:00) Central Time</option>
+                                                <option>(UTC-07:00) Mountain Time</option>
+                                                <option>(UTC-08:00) Pacific Time</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label for="dateFormat" class="form-label">Date Format</label>
+                                            <select class="form-select" id="dateFormat">
+                                                <option selected>MM/DD/YYYY</option>
+                                                <option>DD/MM/YYYY</option>
+                                                <option>YYYY-MM-DD</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label for="timeFormat" class="form-label">Time Format</label>
+                                            <select class="form-select" id="timeFormat">
+                                                <option selected>12-hour</option>
+                                                <option>24-hour</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="form-check form-switch mb-3">
+                                        <input class="form-check-input" type="checkbox" id="storeStatus" checked>
+                                        <label class="form-check-label" for="storeStatus">Store Status (Online/Offline)</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-3">
+                                        <input class="form-check-input" type="checkbox" id="inventoryManagement" checked>
+                                        <label class="form-check-label" for="inventoryManagement">Inventory Management</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-3">
+                                        <input class="form-check-input" type="checkbox" id="customerReviews" checked>
+                                        <label class="form-check-label" for="customerReviews">Allow Customer Reviews</label>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Methods -->
+                    <div class="settings-content" id="payment-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="card-title">Payment Methods</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-4">
+                                    <h6>Enabled Payment Methods</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="creditCard" checked>
+                                        <label class="form-check-label" for="creditCard">Credit/Debit Cards</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="paypal" checked>
+                                        <label class="form-check-label" for="paypal">PayPal</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="applePay">
+                                        <label class="form-check-label" for="applePay">Apple Pay</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="googlePay">
+                                        <label class="form-check-label" for="googlePay">Google Pay</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="bankTransfer">
+                                        <label class="form-check-label" for="bankTransfer">Bank Transfer</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="cashOnDelivery">
+                                        <label class="form-check-label" for="cashOnDelivery">Cash on Delivery</label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Payment Gateway Settings</h6>
+                                    <div class="mb-3">
+                                        <label for="stripeKey" class="form-label">Stripe Publishable Key</label>
+                                        <input type="text" class="form-control" id="stripeKey" value="pk_test_51Example">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="paypalClientId" class="form-label">PayPal Client ID</label>
+                                        <input type="text" class="form-control" id="paypalClientId" value="AExample123">
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Payment Security</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="3dSecure" checked>
+                                        <label class="form-check-label" for="3dSecure">Enable 3D Secure Authentication</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="savePaymentMethods" checked>
+                                        <label class="form-check-label" for="savePaymentMethods">Allow customers to save payment methods</label>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">Save Payment Settings</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Options -->
+                    <div class="settings-content" id="shipping-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="card-title">Shipping Options</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-4">
+                                    <h6>Shipping Providers</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="fedex" checked>
+                                        <label class="form-check-label" for="fedex">FedEx</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="ups" checked>
+                                        <label class="form-check-label" for="ups">UPS</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="usps" checked>
+                                        <label class="form-check-label" for="usps">USPS</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="dhl">
+                                        <label class="form-check-label" for="dhl">DHL</label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Shipping Methods</h6>
+                                    <div class="card mb-3">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                                <h6 class="mb-0">Standard Shipping</h6>
+                                                <div class="form-check form-switch">
+                                                    <input class="form-check-input" type="checkbox" checked>
+                                                </div>
+                                            </div>
+                                            <p class="text-muted mb-1">5-7 business days</p>
+                                            <p class="mb-0">$4.99 or free on orders over $50</p>
+                                        </div>
+                                    </div>
+                                    <div class="card mb-3">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                                <h6 class="mb-0">Express Shipping</h6>
+                                                <div class="form-check form-switch">
+                                                    <input class="form-check-input" type="checkbox" checked>
+                                                </div>
+                                            </div>
+                                            <p class="text-muted mb-1">2-3 business days</p>
+                                            <p class="mb-0">$9.99</p>
+                                        </div>
+                                    </div>
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                                <h6 class="mb-0">Next Day Delivery</h6>
+                                                <div class="form-check form-switch">
+                                                    <input class="form-check-input" type="checkbox">
+                                                </div>
+                                            </div>
+                                            <p class="text-muted mb-1">Next business day</p>
+                                            <p class="mb-0">$19.99</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Shipping Zones</h6>
+                                    <div class="table-responsive">
+                                        <table class="table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Zone Name</th>
+                                                    <th>Countries</th>
+                                                    <th>Actions</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>Domestic</td>
+                                                    <td>United States</td>
+                                                    <td>
+                                                        <button class="btn btn-sm btn-outline-primary">Edit</button>
+                                                        <button class="btn btn-sm btn-outline-danger">Delete</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Europe</td>
+                                                    <td>Germany, France, UK, Italy, Spain</td>
+                                                    <td>
+                                                        <button class="btn btn-sm btn-outline-primary">Edit</button>
+                                                        <button class="btn btn-sm btn-outline-danger">Delete</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>International</td>
+                                                    <td>All other countries</td>
+                                                    <td>
+                                                        <button class="btn btn-sm btn-outline-primary">Edit</button>
+                                                        <button class="btn btn-sm btn-outline-danger">Delete</button>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <button class="btn btn-sm btn-primary">Add Shipping Zone</button>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">Save Shipping Settings</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tax Settings -->
+                    <div class="settings-content" id="tax-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="card-title">Tax Settings</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-4">
+                                    <h6>Tax Calculation</h6>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="radio" name="taxCalculation" id="taxAuto" checked>
+                                        <label class="form-check-label" for="taxAuto">
+                                            Automatically calculate taxes
+                                        </label>
+                                    </div>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="radio" name="taxCalculation" id="taxManual">
+                                        <label class="form-check-label" for="taxManual">
+                                            Set tax rates manually
+                                        </label>
+                                    </div>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="radio" name="taxCalculation" id="taxNone">
+                                        <label class="form-check-label" for="taxNone">
+                                            Don't calculate taxes
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Tax Rates</h6>
+                                    <div class="table-responsive">
+                                        <table class="table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Country</th>
+                                                    <th>State/Region</th>
+                                                    <th>Zip/Post Code</th>
+                                                    <th>Rate</th>
+                                                    <th>Actions</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>United States</td>
+                                                    <td>California</td>
+                                                    <td>*</td>
+                                                    <td>7.25%</td>
+                                                    <td>
+                                                        <button class="btn btn-sm btn-outline-primary">Edit</button>
+                                                        <button class="btn btn-sm btn-outline-danger">Delete</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>United States</td>
+                                                    <td>New York</td>
+                                                    <td>*</td>
+                                                    <td>8.875%</td>
+                                                    <td>
+                                                        <button class="btn btn-sm btn-outline-primary">Edit</button>
+                                                        <button class="btn btn-sm btn-outline-danger">Delete</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>United Kingdom</td>
+                                                    <td>*</td>
+                                                    <td>*</td>
+                                                    <td>20%</td>
+                                                    <td>
+                                                        <button class="btn btn-sm btn-outline-primary">Edit</button>
+                                                        <button class="btn btn-sm btn-outline-danger">Delete</button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Germany</td>
+                                                    <td>*</td>
+                                                    <td>*</td>
+                                                    <td>19%</td>
+                                                    <td>
+                                                        <button class="btn btn-sm btn-outline-primary">Edit</button>
+                                                        <button class="btn btn-sm btn-outline-danger">Delete</button>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <button class="btn btn-sm btn-primary">Add Tax Rate</button>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Tax Display</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="pricesIncludeTax" checked>
+                                        <label class="form-check-label" for="pricesIncludeTax">Prices include tax</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="showTax" checked>
+                                        <label class="form-check-label" for="showTax">Show tax information on product pages</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="showTaxCart" checked>
+                                        <label class="form-check-label" for="showTaxCart">Show tax information in cart and checkout</label>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">Save Tax Settings</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notifications -->
+                    <div class="settings-content" id="notifications-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="card-title">Notification Settings</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-4">
+                                    <h6>Email Notifications</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="orderEmails" checked>
+                                        <label class="form-check-label" for="orderEmails">New order notifications</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="lowStockEmails" checked>
+                                        <label class="form-check-label" for="lowStockEmails">Low stock alerts</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="refundEmails" checked>
+                                        <label class="form-check-label" for="refundEmails">Refund requests</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="reviewEmails">
+                                        <label class="form-check-label" for="reviewEmails">New product reviews</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="newsletterEmails" checked>
+                                        <label class="form-check-label" for="newsletterEmails">Newsletter and updates</label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Push Notifications</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="pushOrders" checked>
+                                        <label class="form-check-label" for="pushOrders">New orders</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="pushSales">
+                                        <label class="form-check-label" for="pushSales">Sales performance</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="pushUpdates" checked>
+                                        <label class="form-check-label" for="pushUpdates">System updates</label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>SMS Notifications</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="smsOrders">
+                                        <label class="form-check-label" for="smsOrders">New high-value orders</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="smsCritical">
+                                        <label class="form-check-label" for="smsCritical">Critical system alerts</label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Customer Notifications</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="customerOrder" checked>
+                                        <label class="form-check-label" for="customerOrder">Order confirmation</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="customerShipping" checked>
+                                        <label class="form-check-label" for="customerShipping">Shipping updates</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="customerPromo" checked>
+                                        <label class="form-check-label" for="customerPromo">Promotional offers</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="customerAbandonedCart">
+                                        <label class="form-check-label" for="customerAbandonedCart">Abandoned cart reminders</label>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">Save Notification Settings</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Security -->
+                    <div class="settings-content" id="security-settings">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="card-title">Security Settings</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-4">
+                                    <h6>Authentication</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="twoFactor" checked>
+                                        <label class="form-check-label" for="twoFactor">Enable Two-Factor Authentication</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="sessionTimeout" checked>
+                                        <label class="form-check-label" for="sessionTimeout">Automatic session timeout</label>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="sessionDuration" class="form-label">Session Duration (minutes)</label>
+                                        <input type="number" class="form-control" id="sessionDuration" value="60">
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Password Policy</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="passwordComplexity" checked>
+                                        <label class="form-check-label" for="passwordComplexity">Require complex passwords</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="passwordExpiration">
+                                        <label class="form-check-label" for="passwordExpiration">Password expiration</label>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="passwordExpiryDays" class="form-label">Password Expiry (days)</label>
+                                        <input type="number" class="form-control" id="passwordExpiryDays" value="90" disabled>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="passwordHistory" checked>
+                                        <label class="form-check-label" for="passwordHistory">Prevent password reuse</label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Login Security</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="loginAttempts" checked>
+                                        <label class="form-check-label" for="loginAttempts">Limit login attempts</label>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="maxAttempts" class="form-label">Maximum failed attempts before lockout</label>
+                                        <input type="number" class="form-control" id="maxAttempts" value="5">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="lockoutDuration" class="form-label">Lockout duration (minutes)</label>
+                                        <input type="number" class="form-control" id="lockoutDuration" value="30">
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>API Security</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="apiRateLimit" checked>
+                                        <label class="form-check-label" for="apiRateLimit">Enable API rate limiting</label>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="apiRequests" class="form-label">Maximum requests per minute</label>
+                                        <input type="number" class="form-control" id="apiRequests" value="100">
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="apiKeys" checked>
+                                        <label class="form-check-label" for="apiKeys">Require API keys for access</label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6>Data Security</h6>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="dataEncryption" checked>
+                                        <label class="form-check-label" for="dataEncryption">Encrypt sensitive data</label>
+                                    </div>
+                                    <div class="form-check form-switch mb-2">
+                                        <input class="form-check-input" type="checkbox" id="backups" checked>
+                                        <label class="form-check-label" for="backups">Regular automated backups</label>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="backupFrequency" class="form-label">Backup Frequency</label>
+                                        <select class="form-select" id="backupFrequency">
+                                            <option selected>Daily</option>
+                                            <option>Weekly</option>
+                                            <option>Monthly</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">Save Security Settings</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <!-- Footer -->
+            <div class="footer text-center shadow-sm py-3 mt-5">
+                <p class="m-0">Copyright © 2025. All Rights Reserved. <a href="https://www.templaterise.com/" class="text-primary" target="_blank" >Themes By TemplateRise</a></p>
+            </div>
+        </div>
+    </div>
+     <!-- Scripts -->
+    <script  src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script  src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script  src="./assets/plugin/chart/chart.js"></script>
+    <script  src="./assets/js/chart.js"></script>
+    <script  src="./assets/js/main.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const navLinks = document.querySelectorAll(".settings-nav a");
+            const contents = document.querySelectorAll(".settings-content");
+
+            navLinks.forEach(link => {
+                link.addEventListener("click", function (e) {
+                    e.preventDefault();
+
+                    // remove active class from all nav links
+                    navLinks.forEach(nav => nav.classList.remove("active"));
+
+                    // hide all content
+                    contents.forEach(content => content.classList.remove("active"));
+
+                    // add active class to clicked nav
+                    this.classList.add("active");
+
+                    // get target content id
+                    const target = this.getAttribute("data-settings") + "-settings";
+                    document.getElementById(target).classList.add("active");
+                });
+            });
+        });
+    </script>
+</body>
+</html>

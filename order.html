@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EcomPanel - Order</title>
+    <!-- Stylesheets -->
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon">
+    <link href="./assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./assets/icons/fontawesome/css/fontawesome.min.css" rel="stylesheet">
+    <link href="./assets/icons/fontawesome/css/brands.min.css" rel="stylesheet">
+    <link href="./assets/icons/fontawesome/css/solid.min.css" rel="stylesheet">
+    <link href="./assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+    <!-- Main Wrapper -->
+    <div id="main-wrapper" class="d-flex">
+        <div class="sidebar">
+                <!-- Sidebar -->
+               <div class="sidebar-header">
+                   <div class="lg-logo"><a href="index.html"><img src="./assets/images/logo.png" class="large-logo-img" alt="logo large"></a></div>
+                   <div class="sm-logo"><a href="index.html"><img src="./assets/images/small-logo.png" class="small-logo-img" alt="logo small"></a></div>
+               </div>
+               <div class="sidebar-body  custom-scrollbar">
+                    <ul class="sidebar-menu">
+                        <li class="sidebar-label">Main</li>
+                        <li><a href="index.html" class="sidebar-link"><i class="fa-solid fa-house"></i><p>Dashboard</p></a></li>
+                        <li><a href="product.html" class="sidebar-link"><i class="fa-solid fa-box"></i><p>Product</p></a></li>
+                        <li><a href="add-product.html" class="sidebar-link"><i class="fa-solid fa-plus"></i><p>Add Product</p></a></li>
+                        <li><a href="details-product.html" class="sidebar-link"><i class="fa-solid fa-eye"></i><p>Show Product</p></a></li>
+                        <li><a href="order.html" class="sidebar-link active"><i class="fa-solid fa-cart-shopping"></i><p>Order</p></a></li>
+                        <li><a href="customer.html" class="sidebar-link"><i class="fa-solid fa-users"></i><p>Customer</p></a></li>
+                        <li><a href="analytics.html" class="sidebar-link"><i class="fa-regular fa-chart-bar"></i><p>Analytics</p></a></li>
+                        <li><a href="setting.html" class="sidebar-link"><i class="fa-regular fa-gear"></i><p>Setting</p></a></li>
+                        <li><a href="profile.html" class="sidebar-link"><i class="fa-regular fa-user"></i><p>Profile</p></a></li>
+                        <li><a href="#" class="sidebar-link submenu-parent"><i class="fa-solid fa-list"></i><p>Pages <i class="fa-solid fa-chevron-right right-icon"></i></p></a>
+                            <ul class="sidebar-submenu">
+                                <li><a href="login.html" class="submenu-link"><i class="fa-solid fa-fingerprint"></i><p>Login</p></a></li>
+                                <li><a href="signup.html" class="submenu-link"><i class="fa-solid fa-user-plus"></i><p>Register</p></a></li>
+                                <li><a href="forgot-password.html" class="submenu-link"><i class="fa-solid fa-recycle"></i><p>Forgot password</p></a></li>
+                                <li><a href="404.html" class="submenu-link"><i class="fa-solid fa-ban"></i><p>404 page</p></a></li>
+                                <li><a href="500.html" class="submenu-link"><i class="fa-brands fa-500px"></i><p>500 page</p></a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#" class="sidebar-link"><i class="fa-solid fa-arrow-right-from-bracket"></i><p>Logout</p></a></li>
+                    
+                    </ul>
+               </div>
+        </div>
+
+
+         <!-- Header -->
+        <div class="header-overlay"></div>
+        <div class="header d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center">
+            <div class="menu-toggle me-3 d-block d-lg-none text-color-1"><span><i class="fa-solid fa-bars font-size-24"></i></span></div>
+            <div class="collapse-sidebar me-3 d-none d-lg-block text-color-1"><span><i class="fa-solid font-size-24 fa-bars"></i></span></div>
+            <div><h1 class="page-title">Orders</h1></div>
+        </div>
+        <div class="d-flex align-items-center">
+            <div class="d-none d-md-block d-lg-block me-4">
+                    <div class="search-container">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" class="search-input" placeholder="Search anything..." >
+                    </div>
+            </div>
+            <ul class="nav d-flex align-items-center">
+                <!-- Messages Dropdown -->
+                <li class="nav-item me-2">
+                    <a href="#" class="text-color-1 position-relative header-nav-item"  role="button" 
+                        data-bs-toggle="dropdown" 
+                        data-bs-offset="0,0" 
+                        aria-expanded="false">
+                        <i class="fa-solid fa-envelope fa-lg"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end mt-3">
+                        <div id="chatmessage" class="h-380 scroll-y p-3 custom-scrollbar">
+                            <!-- Chat Timeline -->
+                            <ul class="timeline">
+                                <!-- Item 1 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-1.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">We talked about a project...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 30 min ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 2 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-2.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">You sent an email to the client...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 1 hour ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 3 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-3.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Meeting with the design team...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 2 hours ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 4 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-4.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Reviewed the project documents...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> Yesterday</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Item 5 -->
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/avatar-5.jpg">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Finalized the project timeline...</h6>
+                                            <small class="d-block"><i class="fa-solid fa-clock"></i> 2 days ago</small>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <a class="all-notification" href="#">See all message <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </li>
+                <!-- Notifications Dropdown -->
+                <li class="nav-item me-2">
+                    <a href="#" class="text-color-1 notification header-nav-item" 
+                        role="button" 
+                        data-bs-toggle="dropdown" 
+                        data-bs-offset="0,0" 
+                        aria-expanded="false">
+                        <i class="fa-regular fa-bell fa-lg"></i>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end mt-3">
+                        <div id="Notification" class="h-380 scroll-y p-3 custom-scrollbar">
+                            <!-- Notifications Timeline -->
+                            <ul class="timeline">
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/profile.png">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Dr Smith uploaded a new report</h6>
+                                            <small class="d-block">10 December 2023 - 08:15 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-info">
+                                            AP
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">New Appointment Scheduled</h6>
+                                            <small class="d-block">10 December 2023 - 09:45 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-success">
+                                            <i class="fa fa-check-circle"></i>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Patient checked in at reception</h6>
+                                            <small class="d-block">10 December 2023 - 10:20 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2">
+                                            <img alt="image" width="50" src="./assets/images/profile.png">
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Dr Alice shared a prescription</h6>
+                                            <small class="d-block">10 December 2023 - 11:00 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-danger">
+                                            EM
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Emergency Alert: Critical Patient</h6>
+                                            <small class="d-block">10 December 2023 - 11:30 AM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-panel">
+                                        <div class="media me-2 media-primary">
+                                            <i class="fa fa-calendar-alt"></i>
+                                        </div>
+                                        <div class="media-body">
+                                            <h6 class="mb-1">Next Appointment Reminder</h6>
+                                            <small class="d-block">10 December 2023 - 12:00 PM</small>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                            
+                        </div>
+                        <a class="all-notification" href="#">See all notifications <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </li>
+                <li class="nav-item me-2" id="themeToggle">
+                    <span class="header-nav-item sun-icon">
+                        <svg fill="currentColor" width="20px" height="20px" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"  d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path>
+                        </svg>
+                    </span>
+                    <span class="moon-icon header-nav-item d-none">
+                        <svg fill="currentColor" width="20px" height="20px"  viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                    </span>
+                </li>
+                <!-- User Profile -->
+                <li class="nav-item dropdown user-profile">
+                    <div class="d-flex align-items-center dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img src="./assets/images/avatar-2.jpg" class="user-avatar" alt="">
+                        <div>
+                            <ul class="dropdown-menu mt-3">
+                                <li><h6 class="dropdown-header">Settings</h6></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-regular fa-user"></i> Profile Settings</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-regular fa-bell"></i> Notifications</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-solid fa-shield-halved"></i> Privacy &amp; Security</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fa-regular fa-credit-card"></i> Billing</a></li>
+                                <li>
+                                    <div class="sign-out">
+                                    <a class="dropdown-item text-danger" href="#"><i class="fa-solid fa-right-from-bracket"></i> Sign out</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        </div>
+       <!-- Content Wrapper -->
+        <div class="content-wrapper">
+            <!-- Main Content -->
+            <div class="main-content">
+               <div class="card mt-4">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="card-title">Orders</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row g-2 align-items-center mb-4">
+                        <div class="col-12 col-md-6 d-flex gap-2">
+                            <select class="form-select">
+                                <option selected="">All Status</option>
+                                <option>Processing</option>
+                                <option>Shipped</option>
+                                <option>Delivered</option>
+                                <option>Cancelled</option>
+                            </select>
+                            <input type="date" class="form-control" placeholder="Date">
+                        </div>
+                        <div class="col-12 col-md-4 col-lg-3 ms-auto">
+                            <div class="position-relative">
+                                <input type="text" class="form-control" placeholder="Search">
+                                <span class="fa fa-search position-absolute top-50 end-0 translate-middle-y me-3 text-muted"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Date</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#ORD-7821</td>
+                                    <td>John Doe</td>
+                                    <td>Jul 12, 2023</td>
+                                    <td>$142.00</td>
+                                    <td><span class="badge bg-success">Delivered</span></td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa-regular fa-eye"></i></a>
+                                            <a href="#" class="btn btn-sm btn-outline-danger"><i class="fa-regular fa-pencil"></i></a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-7820</td>
+                                    <td>Sarah Smith</td>
+                                    <td>Jul 12, 2023</td>
+                                    <td>$248.50</td>
+                                    <td><span class="badge bg-warning text-dark">Processing</span></td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa-regular fa-eye"></i></a>
+                                            <a href="#" class="btn btn-sm btn-outline-danger"><i class="fa-regular fa-pencil"></i></a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-7819</td>
+                                    <td>Michael Johnson</td>
+                                    <td>Jul 11, 2023</td>
+                                    <td>$78.99</td>
+                                    <td><span class="badge bg-info">Shipped</span></td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa-regular fa-eye"></i></a>
+                                            <a href="#" class="btn btn-sm btn-outline-danger"><i class="fa-regular fa-pencil"></i></a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-7818</td>
+                                    <td>Emily Davis</td>
+                                    <td>Jul 11, 2023</td>
+                                    <td>$362.40</td>
+                                    <td><span class="badge bg-success">Delivered</span></td>
+                                    <td>
+                                       <div class="btn-group">
+                                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa-regular fa-eye"></i></a>
+                                            <a href="#" class="btn btn-sm btn-outline-danger"><i class="fa-regular fa-pencil"></i></a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-7817</td>
+                                    <td>Robert Wilson</td>
+                                    <td>Jul 10, 2023</td>
+                                    <td>$189.99</td>
+                                    <td><span class="badge bg-danger">Cancelled</span></td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa-regular fa-eye"></i></a>
+                                            <a href="#" class="btn btn-sm btn-outline-danger"><i class="fa-regular fa-pencil"></i></a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-7816</td>
+                                    <td>Jennifer Brown</td>
+                                    <td>Jul 10, 2023</td>
+                                    <td>$542.80</td>
+                                    <td><span class="badge bg-info">Shipped</span></td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa-regular fa-eye"></i></a>
+                                            <a href="#" class="btn btn-sm btn-outline-danger"><i class="fa-regular fa-pencil"></i></a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-7815</td>
+                                    <td>David Miller</td>
+                                    <td>Jul 9, 2023</td>
+                                    <td>$92.50</td>
+                                    <td><span class="badge bg-warning text-dark">Processing</span></td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <a href="#" class="btn btn-sm btn-outline-primary"><i class="fa-regular fa-eye"></i></a>
+                                            <a href="#" class="btn btn-sm btn-outline-danger"><i class="fa-regular fa-pencil"></i></a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <nav aria-label="Page navigation">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1">Previous</a>
+                            </li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">Next</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            </div>
+            <!-- Footer -->
+            <div class="footer text-center shadow-sm py-3 mt-5">
+                <p class="m-0">Copyright © 2025. All Rights Reserved. <a href="https://www.templaterise.com/" class="text-primary" target="_blank" >Themes By TemplateRise</a></p>
+            </div>
+        </div>
+    </div>
+     <!-- Scripts -->
+    <script  src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script  src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script  src="./assets/plugin/chart/chart.js"></script>
+    <script  src="./assets/js/chart.js"></script>
+    <script  src="./assets/js/main.js"></script>
+</body>
+</html>
